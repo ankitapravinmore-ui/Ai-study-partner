@@ -1,0 +1,58 @@
+{
+    "ADMIN": {
+        "subjects": [],
+        "exam_date": "2026-04-23",
+        "tasks": [
+            {
+                "name": "Study python",
+                "day": "Friday",
+                "completed": false
+            },
+            {
+                "name": "Study python",
+                "day": "Monday",
+                "completed": false
+            }
+        ],
+        "marks": {
+            "python": 0
+        },
+        "study_hours": {}
+    },
+    "admin": {
+        "subjects": [
+            {
+                "name": "physics",
+                "hours": 2
+            },
+            {
+                "name": "chemistry",
+                "hours": 2
+            },
+            {
+                "name": "math1",
+                "hours": 3
+            }
+        ],
+        "exam_date": "2026-04-25",
+        "tasks": [
+            {
+                "name": "Study physics",
+                "day": "Sunday",
+                "completed": false
+            },
+            {
+                "name": "Study chemistry",
+                "day": "Sunday",
+                "completed": false
+            },
+            {
+                "name": "Study math1",
+                "day": "Saturday",
+                "completed": false
+            }
+        ],
+        "marks": {},
+        "study_hours": {}
+    }
+}
